@@ -1,0 +1,27 @@
+# Maven target directory
+/target/
+
+# IDE files
+*.iml
+.idea/
+*.classpath
+*.project
+*.settings/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# OneDrive temp files
+~$*
+
+# Java build artifacts
+*.class
+
+# Environment files
